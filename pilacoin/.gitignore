@@ -31,3 +31,6 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Chaves locais da carteira
+**/keys/keypair.der
